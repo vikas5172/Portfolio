@@ -1,0 +1,454 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vikas Maurya | Portfolio</title>
+    <meta name="description" content="Portfolio of Vikas Maurya - Data Analyst & Developer">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <!-- Background Animation Elements -->
+    <div class="bg-mesh"></div>
+    <div class="blob blob-1"></div>
+    <div class="blob blob-2"></div>
+    <div class="blob blob-3"></div>
+
+    <!-- Custom Cursor -->
+    <div class="cursor-dot"></div>
+    <div class="cursor-outline"></div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-content">
+            <a href="#home" class="logo"></a>
+            <ul class="nav-links">
+                <li><a href="#home" class="active">Home</a></li>
+                <li><a href="#about">About Me</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#experience">Experience</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main>
+        <!-- Introduction & Summary Section -->
+        <section id="home" class="hero">
+            <div class="hero-content">
+                <span
+                    style="background: rgba(0, 242, 254, 0.1); color: var(--accent-primary); padding: 0.4rem 1rem; border-radius: 20px; font-size: 0.85rem; margin-bottom: 2rem; display: inline-block; border: 1px solid rgba(0, 242, 254, 0.3);">Introduction
+                    & Summary</span>
+                <p class="greeting" style="margin-top: 1rem;">Hi, my name is</p>
+                <h1 class="name">Vikas Maurya.</h1>
+                <h2 class="role">I build <span class="typewriter text-gradient"></span></h2>
+                <p class="summary">Data Enthusiast & Full-Stack Developer with a knack for transforming complex data
+                    into actionable insights and building scalable web applications.</p>
+                <div class="hero-buttons">
+                    <a href="#projects" class="btn btn-primary">View My Work</a>
+                    <a href="General CV Version 2.pdf" class="btn btn-outline" download>Download Resume (PDF) <i
+                            class="fas fa-download"></i></a>
+                </div>
+                <div class="social-links">
+                    <a href="https://github.com/vikas5172" target="_blank" aria-label="GitHub"><i
+                            class="fab fa-github"></i></a>
+                    <a href="https://linkedin.com/in/vikasmaurya5172" target="_blank" aria-label="LinkedIn"><i
+                            class="fab fa-linkedin-in"></i></a>
+                    <a href="mailto:vikasmaurya5172@gmail.com" aria-label="Email"><i class="fas fa-envelope"></i></a>
+                </div>
+            </div>
+            <div class="hero-image-container">
+                <div class="hero-shape"></div>
+                <div class="hero-icon">
+                    <i class="fas fa-chart-network floating-icon icon-1"></i>
+                    <i class="fas fa-code floating-icon icon-2"></i>
+                    <i class="fas fa-database floating-icon icon-3"></i>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Me Section -->
+        <section id="about" class="about">
+            <h2 class="section-title">About Me</h2>
+            <div class="about-container">
+                <div class="about-text glass-card">
+                    <h3>Who am I?</h3>
+                    <p>I am a highly motivated Computer Science student at Lovely Professional University, specializing
+                        in Data Science and Full-Stack Development. I excel in extracting meaningful patterns from data
+                        and creating robust, user-centric dashboards and web applications.</p>
+                </div>
+                <div class="education-timeline">
+                    <div class="timeline-item glass-card slide-in">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <span class="date">Aug 2023 - Present</span>
+                            <h3>B.Tech - Computer Science and Engineering</h3>
+                            <h4>Lovely Professional University, Punjab</h4>
+                            <p>CGPA: 8.17</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item glass-card slide-in">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <span class="date">Apr 2022 - Mar 2023</span>
+                            <h3>Intermediate (XII)</h3>
+                            <h4>K.M. Public School, Haryana</h4>
+                            <p>Percentage: 83%</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item glass-card slide-in">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <span class="date">Apr 2020 - Mar 2021</span>
+                            <h3>Matriculation (X)</h3>
+                            <h4>K.M. Public School, Haryana</h4>
+                            <p>Percentage: 94%</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills & Technologies Section -->
+        <section id="skills" class="skills">
+            <h2 class="section-title">Skills & Technologies</h2>
+            <div class="skills-grid">
+                <div class="skill-category glass-card hover-lift">
+                    <div class="skill-header">
+                        <i class="fas fa-code"></i>
+                        <h3>Languages</h3>
+                    </div>
+                    <div class="skill-tags">
+                        <span class="tag">Python</span>
+                        <span class="tag">SQL</span>
+                        <span class="tag">C/C++</span>
+                        <span class="tag">JavaScript</span>
+                    </div>
+                </div>
+
+                <div class="skill-category glass-card hover-lift">
+                    <div class="skill-header">
+                        <i class="fas fa-layer-group"></i>
+                        <h3>Frameworks</h3>
+                    </div>
+                    <div class="skill-tags">
+                        <span class="tag">NumPy</span>
+                        <span class="tag">Pandas</span>
+                        <span class="tag">Matplotlib</span>
+                        <span class="tag">Seaborn</span>
+                        <span class="tag">Scikit-learn</span>
+                        <span class="tag">React.js</span>
+                        <span class="tag">Node.js</span>
+                        <span class="tag">Express.js</span>
+                    </div>
+                </div>
+
+                <div class="skill-category glass-card hover-lift">
+                    <div class="skill-header">
+                        <i class="fas fa-tools"></i>
+                        <h3>Tools & Platforms</h3>
+                    </div>
+                    <div class="skill-tags">
+                        <span class="tag">Git & GitHub</span>
+                        <span class="tag">MySQL</span>
+                        <span class="tag">MongoDB</span>
+                        <span class="tag">PowerBI</span>
+                        <span class="tag">MS Excel</span>
+                        <span class="tag">Jupyter</span>
+                    </div>
+                </div>
+
+                <div class="skill-category glass-card hover-lift">
+                    <div class="skill-header">
+                        <i class="fas fa-user-tie"></i>
+                        <h3>Soft Skills</h3>
+                    </div>
+                    <div class="skill-tags">
+                        <span class="tag">Analytical Thinking</span>
+                        <span class="tag">Critical Thinking</span>
+                        <span class="tag">Leadership</span>
+                        <span class="tag">Problem Solving</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="projects">
+            <h2 class="section-title">Projects</h2>
+            <div class="projects-grid">
+                <!-- Project 1 -->
+                <div class="project-card glass-card">
+                    <div class="project-content">
+                        <div class="project-header">
+                            <i class="far fa-folder-open folder-icon"></i>
+                            <div class="project-links">
+                                <a href="https://github.com/vikas5172" target="_blank"><i class="fab fa-github"></i></a>
+                                <a href="https://www.linkedin.com/feed/update/urn:li:activity:7408925688981782529/" target="_blank" title="View on LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                            </div>
+                        </div>
+                        <h3 class="project-title">Live Crypto Market Analytics Dashboard</h3>
+                        <p class="project-date">Nov 2025 – Dec 2025</p>
+                        <p class="project-description">Developed a real-time analytics dashboard integrating CoinGecko
+                            APIs to fetch and visualize live cryptocurrency market data, price volatility, and global
+                            metrics. Implemented complex DAX measures and Power Query for data transformation.</p>
+                        <ul class="project-tech-list">
+                            <li>PowerBI</li>
+                            <li>APIs</li>
+                            <li>DAX</li>
+                            <li>Power Query</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Project 2 -->
+                <div class="project-card glass-card">
+                    <div class="project-content">
+                        <div class="project-header">
+                            <i class="far fa-folder-open folder-icon"></i>
+                            <div class="project-links">
+                                <a href="https://github.com/vikas5172/MNREGA-Data-Analysis-and-Visualization"
+                                    target="_blank"><i class="fab fa-github"></i></a>
+                            </div>
+                        </div>
+                        <h3 class="project-title">MNREGA Data Analysis & Visualization</h3>
+                        <p class="project-date">Mar 2025 – May 2025</p>
+                        <p class="project-description">In-depth analysis of 3-year MNREGA dataset evaluating trends in
+                            employment, wage distribution, and budget allocation. Created interactive Excel dashboards
+                            and comprehensive suite of visualizations.</p>
+                        <ul class="project-tech-list">
+                            <li>Python</li>
+                            <li>Pandas</li>
+                            <li>Seaborn</li>
+                            <li>Excel</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Project 3 -->
+                <div class="project-card glass-card">
+                    <div class="project-content">
+                        <div class="project-header">
+                            <i class="far fa-folder-open folder-icon"></i>
+                            <div class="project-links">
+                                <a href="https://github.com/vikas5172" target="_blank"><i class="fab fa-github"></i></a>
+                            </div>
+                        </div>
+                        <h3 class="project-title">Carbon Footprint Tracker</h3>
+                        <p class="project-date">June 2025 – July 2025</p>
+                        <p class="project-description">Web application calculating individual CO2 emissions based on
+                            daily activity logs. Features a secure backend with JWT authentication and interactive
+                            frontend dashboards and leaderboards.</p>
+                        <ul class="project-tech-list">
+                            <li>MongoDB</li>
+                            <li>Express.js</li>
+                            <li>React.js</li>
+                            <li>Node.js</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Project 4 -->
+                <div class="project-card glass-card">
+                    <div class="project-content">
+                        <div class="project-header">
+                            <i class="far fa-folder-open folder-icon"></i>
+                            <div class="project-links">
+                                <a href="https://github.com/vikas5172/TheSevensClub" target="_blank"><i
+                                        class="fab fa-github"></i></a>
+                                <a href="https://thesevensclub.netlify.app/" target="_blank"><i
+                                        class="fas fa-external-link-alt"></i></a>
+                            </div>
+                        </div>
+                        <h3 class="project-title">The Sevens Club - Outreach Website</h3>
+                        <p class="project-date">July 2025 – August 2025</p>
+                        <p class="project-description">Built a professional, public-facing website for "The Sevens Club"
+                            to showcase their services in social media outreach and community building. Implemented
+                            sections including "What we do", "Our Impact", "Our Team" profiles, and a "Contact Us" form,
+                            deployed via Netlify.</p>
+                        <ul class="project-tech-list">
+                            <li>HTML</li>
+                            <li>CSS</li>
+                            <li>JavaScript</li>
+                            <li>Netlify</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Experience Section -->
+        <section id="experience" class="training">
+            <h2 class="section-title">Experience (Internships & Work)</h2>
+            <div class="achievements-container" style="margin-bottom: 4rem;">
+                <div class="training-card glass-card">
+                    <div class="training-header">
+                        <h3>Full-Stack Development Trainee</h3>
+                        <span>Cipher Schools | June 2025 - July 2025</span>
+                    </div>
+                    <p>Completed intensive MERN stack training. Mastered RESTful API design. Built a secure Carbon
+                        Footprint Tracker app using JWT, Bcrypt, MongoDB, Express, React, and Node.js.</p>
+                    <a href="https://www.cipherschools.com/certificate/preview?id=687f3a2f7efd6d509070472a" target="_blank" class="btn btn-outline" style="padding: 0.4rem 1rem; font-size: 0.9rem; margin-top: 1rem; display: inline-flex; align-items: center;"><i class="fas fa-external-link-alt" style="margin-right: 6px;"></i> View Certificate</a>
+                </div>
+            </div>
+
+            <h2 class="section-title">Certifications & Courses</h2>
+            <div class="certifications-grid" style="margin-bottom: 4rem;">
+                <div class="cert-item glass-card hover-lift">
+                    <i class="fas fa-shield-alt highlight-icon"></i>
+                    <div>
+                        <h4>Privacy & Security in Online Social Media</h4>
+                        <p>NPTEL Certification &bull; October 2025</p>
+                        <a href="https://archive.nptel.ac.in/content/noc/NOC25/SEM2/Ecertificates/106/noc25-cs117/Course/NPTEL25CS117S135870194010970123.pdf"
+                            target="_blank" class="btn btn-outline"
+                            style="padding: 0.3rem 0.8rem; font-size: 0.8rem; margin-top: 0.8rem;"><i
+                                class="fas fa-external-link-alt" style="font-size: 0.8rem; margin-right: 4px;"></i> View
+                            Certificate</a>
+                    </div>
+                </div>
+                <div class="cert-item glass-card hover-lift">
+                    <i class="fab fa-ethereum highlight-icon"></i>
+                    <div>
+                        <h4>Web3.0 & Blockchain Session</h4>
+                        <p>Developers Community &bull; March 2025</p>
+                        <a href="https://verification.givemycertificate.com/v/55d223e4-d74a-416a-86c9-f0ab01ead23c"
+                            target="_blank" class="btn btn-outline"
+                            style="padding: 0.3rem 0.8rem; font-size: 0.8rem; margin-top: 0.8rem;"><i
+                                class="fas fa-external-link-alt" style="font-size: 0.8rem; margin-right: 4px;"></i> View
+                            Certificate</a>
+                    </div>
+                </div>
+                <div class="cert-item glass-card hover-lift">
+                    <i class="fas fa-cloud highlight-icon"></i>
+                    <div>
+                        <h4>Cloud Computing</h4>
+                        <p>NPTEL Certification &bull; April 2024</p>
+                        <a href="https://archive.nptel.ac.in/content/noc/NOC25/SEM1/Ecertificates/106/noc25-cs11/Course/NPTEL25CS11S153730312804257146.pdf"
+                            target="_blank" class="btn btn-outline"
+                            style="padding: 0.3rem 0.8rem; font-size: 0.8rem; margin-top: 0.8rem;"><i
+                                class="fas fa-external-link-alt" style="font-size: 0.8rem; margin-right: 4px;"></i> View
+                            Certificate</a>
+                    </div>
+                </div>
+                <div class="cert-item glass-card hover-lift">
+                    <i class="fas fa-laptop-code highlight-icon"></i>
+                    <div>
+                        <h4>Responsive Web Design</h4>
+                        <p>FreeCodeCamp &bull; December 2023</p>
+                        <a href="https://www.freecodecamp.org/certification/vikasmaurya5172/responsive-web-design"
+                            target="_blank" class="btn btn-outline"
+                            style="padding: 0.3rem 0.8rem; font-size: 0.8rem; margin-top: 0.8rem;"><i
+                                class="fas fa-external-link-alt" style="font-size: 0.8rem; margin-right: 4px;"></i> View
+                            Certificate</a>
+                    </div>
+                </div>
+            </div>
+
+            <h2 class="section-title">Competitive Programming & Hackathons</h2>
+            <div class="certifications-grid" style="margin-bottom: 4rem;">
+                <div class="cert-item glass-card hover-lift">
+                    <i class="fas fa-trophy highlight-icon"></i>
+                    <div>
+                        <h4>Analytical Leaderboard Competition</h4>
+                        <p>Qualified for Round 2 & awarded exclusive merchandise (Nov 2025)</p>
+                        <a href="https://www.linkedin.com/feed/update/urn:li:activity:7421229571284561920/" target="_blank" class="btn btn-outline" style="padding: 0.3rem 0.8rem; font-size: 0.8rem; margin-top: 0.8rem;"><i class="fab fa-linkedin-in" style="font-size: 0.8rem; margin-right: 4px;"></i> View Post</a>
+                    </div>
+                </div>
+                <div class="cert-item glass-card hover-lift">
+                    <i class="fas fa-medal highlight-icon"></i>
+                    <div>
+                        <h4>Top Performer - SecureDApp</h4>
+                        <p>Winner of Week 1 (SBSI) in Bharat Security Initiative (Apr 2025)</p>
+                        <a href="https://www.linkedin.com/feed/update/urn:li:activity:7321518225769308161/" target="_blank" class="btn btn-outline" style="padding: 0.3rem 0.8rem; font-size: 0.8rem; margin-top: 0.8rem;"><i class="fab fa-linkedin-in" style="font-size: 0.8rem; margin-right: 4px;"></i> View Post</a>
+                    </div>
+                </div>
+                <div class="cert-item glass-card hover-lift">
+                    <i class="fab fa-hackerrank highlight-icon"></i>
+                    <div>
+                        <h4>HackerRank</h4>
+                        <p>4-Star Gold Badges in Python & Problem Solving</p>
+                        <a href="https://www.hackerrank.com/profile/vikasmaurya5172" target="_blank" class="btn btn-outline" style="padding: 0.3rem 0.8rem; font-size: 0.8rem; margin-top: 0.8rem;"><i class="fas fa-external-link-alt" style="font-size: 0.8rem; margin-right: 4px;"></i> View Profile</a>
+                    </div>
+                </div>
+                <div class="cert-item glass-card hover-lift">
+                    <i class="fas fa-code highlight-icon"></i>
+                    <div>
+                        <h4>LeetCode</h4>
+                        <p>Solved 100+ Data Structures & Algorithm Problems</p>
+                        <a href="https://leetcode.com/u/Vikas5172/" target="_blank" class="btn btn-outline" style="padding: 0.3rem 0.8rem; font-size: 0.8rem; margin-top: 0.8rem;"><i class="fas fa-external-link-alt" style="font-size: 0.8rem; margin-right: 4px;"></i> View Profile</a>
+                    </div>
+                </div>
+            </div>
+
+
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact">
+            <h2 class="section-title">Get In Touch</h2>
+            <div class="contact-container">
+                <div class="contact-info-panel glass-card">
+                    <h3 style="font-size: 1.5rem; margin-bottom: 1rem; color: var(--accent-primary);">Contact Information</h3>
+                    <p style="margin-bottom: 2rem; color: var(--text-secondary);">I'm currently looking for new opportunities. Whether you have a question or just want to say hi, I'll try my best to get back to you!</p>
+
+                    <div class="contact-info">
+                        <div class="contact-item">
+                            <i class="fas fa-envelope"></i>
+                            <a href="mailto:vikasmaurya5172@gmail.com">vikasmaurya5172@gmail.com</a>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-phone"></i>
+                            <a href="tel:+917988569342">+91-7988569342</a>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>Haryana, India</span>
+                        </div>
+                    </div>
+                </div>
+
+                <form class="contact-form glass-card" action="#" method="POST" onsubmit="event.preventDefault(); alert('Form submitted! This is a UI layout mock.');">
+                    <div class="form-group">
+                        <input type="text" placeholder="Your Name" required class="form-control">
+                    </div>
+                    <div class="form-group">
+                        <input type="email" placeholder="Your Email" required class="form-control">
+                    </div>
+                    <div class="form-group">
+                        <input type="text" placeholder="Subject" required class="form-control">
+                    </div>
+                    <div class="form-group">
+                        <textarea placeholder="Your Message" rows="5" required class="form-control"></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary lg-btn" style="width: 100%; justify-content: center;">Send Message</button>
+                </form>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer>
+            <div class="social-links">
+                <a href="https://github.com/vikas5172" target="_blank"><i class="fab fa-github"></i></a>
+                <a href="https://linkedin.com/in/vikasmaurya5172" target="_blank"><i class="fab fa-linkedin-in"></i></a>
+            </div>
+            <p>Designed & Built by Vikas Maurya</p>
+        </footer>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
